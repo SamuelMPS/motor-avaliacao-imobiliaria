@@ -138,3 +138,8 @@ não carrega parâmetro de nenhum lugar.
 ## Licença
 
 MIT. Veja [LICENSE](LICENSE) e [NOTICE](NOTICE).
+
+
+## Governança — Congelado como referência (2026-12-26)
+
+Este repositório está **congelado como referência**. A fonte única ativa para avaliação imobiliária e ITBI é **`veritax-web`**.
