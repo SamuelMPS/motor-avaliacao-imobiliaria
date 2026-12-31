@@ -6,7 +6,7 @@ mercado e o método evolutivo (terreno mais edificação depreciada), com
 homogeneização, memória de cálculo passo a passo e grau de precisão e de
 fundamentação.
 
-O problema que ela resolve é estreito: quem avalia imóvel refaz essas contas
+O uso é estreito. Quem avalia imóvel costuma refazer essas contas
 em planilha solta, com fator escondido em célula e parâmetro sem origem
 declarada. Aqui cada fator, custo e coeficiente entra nomeado por quem chama,
 a conta volta escrita linha a linha, e o que não foi informado aparece como
@@ -130,7 +130,7 @@ print(resultado.aviso)
 
 ## Manutenção
 
-Projeto mantido por hobby, sem suporte, sem prazo de resposta e sem
+Postei como está. Sem suporte, sem prazo de resposta e sem
 compromisso de evolução. Correções de conta com caso conferido à mão são
 bem-vindas; pedido de parâmetro pronto de mercado, não, porque a biblioteca
 não carrega parâmetro de nenhum lugar.
